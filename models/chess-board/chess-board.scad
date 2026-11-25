@@ -15,7 +15,7 @@ include <BOSL2/std.scad>
 
 /* [Board] */
 // Edge length of a single field
-field_size = 30; // [20:1:50]
+field_size = 45; // [20:1:50]
 // Thickness of the board at its border and light fields
 board_thickness = 12; // [10:0.5:25]
 // Width of the plain frame around the 8x8 fields
@@ -258,4 +258,4 @@ module main_assembly() {
         print_dowels();
 }
 
-main_assembly();
+if ($preview) main_assembly();
