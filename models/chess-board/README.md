@@ -1,7 +1,14 @@
-v
-> 🔗 [Chess Board - MakerWorld](https://makerworld.com/en/makerlab/parametricModelMaker?from=model_page&modelName=chess-board.scad&scadUrl=https%3A%2F%2Fraw.githubusercontent.com%2Fjhermann%2Fthings%2Frefs%2Fheads%2Fmain%2Fmodels%2Fchess-board%2Fchess-board.scad)
+# Chess Board <!-- omit from toc -->
+
+**Contents**
+
+- [Features](#features)
+- [Printing](#printing)
+- [Parameters](#parameters)
 
 A parametric 8x8 chess board, printed as four 4x4-field quadrants (2x2) that are joined with round fluted dowels. The default board is 260 mm square, each quadrant 130 mm, so it fits onto a 256 mm printer bed.
+
+> 🔗 [Chess Board on MakerWorld](https://makerworld.com/en/makerlab/parametricModelMaker?from=model_page&modelName=chess-board.scad&scadUrl=https%3A%2F%2Fraw.githubusercontent.com%2Fjhermann%2Fthings%2Frefs%2Fheads%2Fmain%2Fmodels%2Fchess-board%2Fchess-board.scad)
 
 > ![model view](model-image.png)
 
