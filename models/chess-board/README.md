@@ -31,7 +31,7 @@ The parts are laid out flat on the plate, top face up:
 | 1-4   | One quadrant each             |
 | 5     | All dowels, standing upright  |
 
-For AMS printing, assign or paint the field colours in the slicer; an STL does not retain the preview colours. Without AMS, set `with_ams` to false and change from dark to light filament at `board_thickness - field_relief`. A positive `field_relief` is needed for this colour change.
+For AMS printing, use the 3MF generated on MakerWorld, or assign or paint the field colours in the slicer; an STL does not retain the preview colours. Without AMS, set `with_ams` to false and change from dark to light filament at `board_thickness - field_relief`. A positive `field_relief` is needed for this colour change.
 
 Slide a dowel halfway into the holes of one quadrant, then press the neighbouring quadrant onto it. Add a drop of glue for a permanent joint.
 
